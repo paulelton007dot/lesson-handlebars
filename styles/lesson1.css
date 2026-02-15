@@ -1,0 +1,21 @@
+.lesson1 { display: flex; flex-direction: column; gap: 12px; }
+.lesson1__header h2 { margin: 0 0 6px 0; }
+.lesson1__selected { display: flex; gap: 8px; align-items: center; }
+
+.lesson1__list { display: flex; flex-direction: column; gap: 6px; }
+
+.lesson1__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.lesson1__row.is-selected {
+  outline: 2px solid rgba(255,255,255,0.35);
+}
+
+.lesson1__tier { opacity: 0.85; font-size: 12px; }

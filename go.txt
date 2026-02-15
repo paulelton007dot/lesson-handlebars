@@ -1,0 +1,5 @@
+// make junction in Windows
+New-Item -ItemType Junction -Path "C:\Users\Admin\AppData\Local\FoundryVTT\Data\modules\lesson-handlebars" -Value "D:\VSCodeOnDDrive\HBS4FVTT"
+
+// to run app
+new globalThis.Lesson1HBApp().render(true);

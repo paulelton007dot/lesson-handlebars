@@ -1,0 +1,11 @@
+{
+  "id": "lesson-handlebars",
+  "title": "Lesson: Handlebars Practice",
+  "description": "Practice module for ApplicationV2 + HandlebarsApplicationMixin",
+  "version": "0.0.1",
+  "authors": [{ "name": "Paul Elton" }],
+  "minimumCoreVersion": "13",
+  "compatibleCoreVersion": "13",
+  "esmodules": ["scripts/init.js"],
+  "styles": ["styles/lesson1.css"]
+}

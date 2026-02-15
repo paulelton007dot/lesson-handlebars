@@ -1,0 +1,30 @@
+<div class="lesson1">
+  <header class="lesson1__header">
+    <h2>Contacts</h2>
+
+    {{#if selectedName}}
+      <div class="lesson1__selected">
+        Selected: <strong>{{selectedName}}</strong>
+        <button type="button" data-action="clearSelection">Clear</button>
+      </div>
+    {{else}}
+      <div class="lesson1__selected">
+        Selected: <em>none</em>
+      </div>
+    {{/if}}
+  </header>
+
+  <section class="lesson1__list">
+    {{#each contacts}}
+      <button
+        type="button"
+        class="lesson1__row {{#if (eq this.name ../selectedName)}}is-selected{{/if}}"
+        data-action="selectContact"
+        data-name="{{this.name}}"
+      >
+        <span class="lesson1__name">{{this.name}}</span>
+        <span class="lesson1__tier">{{this.tier}}</span>
+      </button>
+    {{/each}}
+  </section>
+</div>
